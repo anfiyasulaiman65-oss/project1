@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Interior Designs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fafafa;
+color:#333;
+}
+
+/* Header */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.9);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+color:#d4a373;
+font-size:28px;
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4a373;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("hero-dg.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:800px;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+/* CTA Buttons */
+
+.cta-group{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+text-decoration:none;
+transition:0.4s;
+}
+
+.btn-primary{
+background:#d4a373;
+color:white;
+}
+
+.btn-primary:hover{
+background:#b5835a;
+transform:translateY(-4px);
+}
+
+.btn-secondary{
+background:transparent;
+border:2px solid white;
+color:white;
+}
+
+.btn-secondary:hover{
+background:white;
+color:#222;
+}
+
+/* Sections */
+
+section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#222;
+}
+
+/* Services */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#d4a373;
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-content h2{
+margin-bottom:20px;
+font-size:40px;
+}
+
+.about-content p{
+line-height:1.8;
+}
+
+/* Portfolio */
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.portfolio img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:15px;
+transition:0.4s;
+}
+
+.portfolio img:hover{
+transform:scale(1.05);
+}
+
+/* Testimonials */
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.testimonial{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.testimonial h4{
+margin-top:15px;
+color:#d4a373;
+}
+
+/* Contact */
+
+.contact{
+background:#222;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact form{
+max-width:700px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+.contact button{
+background:#d4a373;
+color:white;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+}
+
+.contact button:hover{
+background:#b5835a;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Elite Interiors</div>
+
+<nav>
+<ul>
+<li><a href="about.html">Home</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="index.html">Portfolio</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Luxury Interior Design For Modern Living</h1>
+
+<p>
+Transforming homes, offices, and commercial spaces into
+beautiful, functional environments.
+</p>
+
+<div class="cta-group">
+
+<a href="#contact" class="btn btn-primary">
+Book Free Consultation
+</a>
+
+<a href="#portfolio" class="btn btn-secondary">
+View Projects
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Residential Design</h3>
+<p>
+Elegant and comfortable living spaces customized for your lifestyle.
+</p>
+</div>
+
+<div class="card">
+<h3>Commercial Interiors</h3>
+<p>
+Professional office and retail interiors designed for productivity.
+</p>
+</div>
+
+<div class="card">
+<h3>Space Planning</h3>
+<p>
+Smart layouts that maximize beauty and functionality.
+</p>
+</div>
+
+<div class="card">
+<h3>Furniture Selection</h3>
+<p>
+Premium furniture and decor recommendations for every project.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio">
+
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="portfolio">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" alt="">
+
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156" alt="">
+
+<img src="https://images.unsplash.com/photo-1513694203232-719a280e022f" alt="">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="">
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="about">
+
+<img src="about-pic.jpg" alt="">
+
+<div class="about-content">
+
+<h2>About Our Studio</h2>
+
+<p>
+We specialize in luxury interior design that blends aesthetics,
+comfort, and functionality. Our team creates personalized
+spaces that reflect your vision while maintaining timeless elegance.
+</p>
+
+<br>
+
+<a href="#contact" class="btn btn-primary">
+Schedule A Meeting
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+<h2 class="section-title">Client Reviews</h2>
+
+<div class="testimonials">
+
+<div class="testimonial">
+<p>
+"Absolutely stunning transformation. The team exceeded all expectations."
+</p>
+<h4>Sarah Johnson</h4>
+</div>
+
+<div class="testimonial">
+<p>
+"Professional, creative, and detail-oriented from start to finish."
+</p>
+<h4>Michael Brown</h4>
+</div>
+
+<div class="testimonial">
+<p>
+"Our office now looks world-class. Highly recommended."
+</p>
+<h4>David Wilson</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2>Let's Design Your Dream Space</h2>
+<a href="#contact" class="gold-btn">Book Free Consultation</a>
+
+<style>
+.gold-btn{
+display:inline-block;
+padding:16px 40px;
+background:linear-gradient(45deg,#c89b6d,#e6c28b);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+box-shadow:0 10px 25px rgba(200,155,109,.4);
+transition:.3s;
+}
+
+.gold-btn:hover{
+transform:translateY(-5px);
+box-shadow:0 15px 35px rgba(200,155,109,.6);
+}
+</style>
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<textarea rows="5" placeholder="Tell us about your project"></textarea>
+
+<button type="submit">
+Get Free Consultation
+</button>
+
+</form>
+
+</section>
+
+<footer>
+© 2026 Elite Interiors. All Rights Reserved.
+</footer>
+
+<script>
+
+document.querySelector("form").addEventListener("submit", function(e){
+e.preventDefault();
+alert("Thank you! Our design team will contact you shortly.");
+});
+
+</script>
+
+</body>
+</html>
